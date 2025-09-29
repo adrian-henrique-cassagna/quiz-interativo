@@ -1,0 +1,13 @@
+button{
+    width: 175px;
+    height: 50px;
+
+    margin: 10px;
+}
+
+span{
+    display: flex;
+    flex-direction: column;
+
+    font-size: 30px;
+}
